@@ -4,6 +4,9 @@
       "eas": {
         "projectId": "3bc6b13b-65a9-4ab1-871b-11a82dfcde44"
       }
+    },
+    "android": {
+      "package": "com.ktech.smarttracker"
     }
   }
 }
